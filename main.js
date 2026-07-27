@@ -1,15 +1,20 @@
-"use strict"
-
-Const resultado = document.getElementById('resultado')
 
 
+const n1 = document.querySelector("#n1");
+const n2 = document.querySelector("#n2");
+const resultado = document.querySelector("span");
 
-function mostrarResultado() {
-    const valor = document.getElementById('caixa-valor')
-    const valor = document.getElementById('caixa-valor')
-    const mostrarResultado = document.getElementById('resultado')
 
-    const resultado = valor.value + 
-    resultado.texContent = `${valor.value} o resultado é: {Number}`(valor.value).toFixed(2)
-
+    function somar() {
+    resultado.innerHTML = Number(n1.value) + Number(n2.value);
 }
+    function subtrair() {
+    resultado.innerHTML = Number(n1.value) - Number(n2.value);
+}
+    function multiplicar() {
+    resultado.innerHTML = Number(n1.value) * Number(n2.value);
+}
+    function dividir() {
+    resultado.innerHTML = Number(n1.value) / Number(n2.value);
+}
+
