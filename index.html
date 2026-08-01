@@ -5,29 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src="./main.js" defer></script>
-    <title>MinhaCalculadora</title>
-
+    <title>Minha Calculadora</title>
 </head>
 
 <body>
-    <h1>Calculadora</h1>
 
-    Primeiro numero<br /> 
-    <input id="n1" type="number" /><br />
-    Segundo numero<br />
-    <input id="n2" type="number" /><br /><br />
+    <div class="calculadora">
+        <h1>Calculadora</h1>
 
-    <button onclick="somar()">Somar</button>
-    <button onclick="subtrair()">Subtrair</button>
-    <button onclick="multiplicar()">Multiplicar</button>
-    <button onclick="dividir()">Dividir</button>
-    <br /><br />
-    O Resultado é: <span></span> 
+        Primeiro número<br>
+        <input id="n1" type="number"><br>
 
+        Segundo número<br>
+        <input id="n2" type="number"><br><br>
 
-    
+        <button onclick="somar()">Somar</button>
+        <button onclick="subtrair()">Subtrair</button>
+        <button onclick="multiplicar()">Multiplicar</button>
+        <button onclick="dividir()">Dividir</button>
 
-    <main>  
-            
-    
-    </main>
+        <br><br>
+
+        O Resultado é: <span id="resultado"></span>
+    </div>
+
+</body>
+</html>
